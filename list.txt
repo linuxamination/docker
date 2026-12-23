@@ -1,0 +1,16 @@
+services/nginx-reverse-proxy/Dockerfile|Create A multi-stage Dockerfile building Nginx with custom security headers and non-root runtime
+services/nginx-reverse-proxy/docker-compose.yml|Create A Docker Compose stack defining Nginx reverse proxy, healthchecks, networks, and named volumes
+services/nginx-reverse-proxy/.dockerignore|Create A .dockerignore file excluding git metadata, docs, tests, and local secrets from build context
+services/redis-cache/Dockerfile|Create A hardened Redis Dockerfile pinned to an immutable digest with persistence configuration
+services/redis-cache/docker-compose.yml|Create A Docker Compose service for Redis with AOF persistence, memory limits, and restart policy
+apps/python-worker/Dockerfile|Create A slim Python worker Dockerfile using wheels caching, unbuffered logs, and non-root user
+apps/python-worker/docker-compose.yml|Create A Docker Compose manifest running a Python worker alongside environment files and resource caps
+apps/python-worker/.dockerignore|Create A .dockerignore file filtering virtualenvs, __pycache__, coverage reports, and .env files
+apps/node-api/Dockerfile|Create A production Node.js Dockerfile with dependency pruning, dumb-init signal handling, and healthcheck
+stacks/observability/docker-compose.yml|Create A Docker Compose monitoring stack wiring Prometheus, Grafana, and Loki with persistent volumes
+stacks/observability/prometheus.yml|Create A Prometheus scrape configuration file tailored for containerized exporters and Compose targets
+stacks/postgres-ha/docker-compose.yml|Create A Docker Compose PostgreSQL setup with init scripts, read/write volumes, and backup sidecar
+stacks/postgres-ha/initdb.sql|Create An initialization SQL script creating application roles, schemas, and least-privilege grants
+stacks/traefik-edge/docker-compose.yml|Create A Traefik v3 edge routing Compose file with ACME TLS resolvers and Docker provider labels
+stacks/traefik-edge/traefik.yml|Create A static Traefik configuration enabling entrypoints, access logs, and Prometheus metrics
+daemon/daemon.json|Create A hardened Docker daemon.json configuring log rotation, live-restore, storage driver, and ulimits
