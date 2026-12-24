@@ -26,7 +26,7 @@ jobs:
       - name: Configure git and sync latest changes
         run: |
           git config user.name "linuxamination"
-          git config user.email "073157+linuxamination@users.noreply.github.com"
+          git config user.email "1073157+linuxamination@users.noreply.github.com"
           git pull --rebase
 
       - name: Run daily generator script
