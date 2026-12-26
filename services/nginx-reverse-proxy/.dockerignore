@@ -1,0 +1,31 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Documentation & Design
+*.md
+docs/
+design/
+
+# Testing & Local Development
+tests/
+test/
+*.test.*
+*.spec.*
+docker-compose*.yml
+Makefile
+
+# Local secrets & Environment files
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
+
+# Build artifacts & Logs
+*.log
+npm-debug.log*
+tmp/
+temp/

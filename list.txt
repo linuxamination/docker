@@ -1,4 +1,3 @@
-services/nginx-reverse-proxy/.dockerignore|Create A .dockerignore file excluding git metadata, docs, tests, and local secrets from build context
 services/redis-cache/Dockerfile|Create A hardened Redis Dockerfile pinned to an immutable digest with persistence configuration
 services/redis-cache/docker-compose.yml|Create A Docker Compose service for Redis with AOF persistence, memory limits, and restart policy
 apps/python-worker/Dockerfile|Create A slim Python worker Dockerfile using wheels caching, unbuffered logs, and non-root user
@@ -14,3 +13,4 @@ stacks/traefik-edge/traefik.yml|Create A static Traefik configuration enabling e
 daemon/daemon.json|Create A hardened Docker daemon.json configuring log rotation, live-restore, storage driver, and ulimits
 stacks/elk-stack/docker-compose.yml|Create A secure multi-node Elasticsearch Logstash and Kibana monitoring stack with persistent volume management
 stacks/rabbitmq-cluster/docker-compose.yml|Create A Docker Compose stack defining a multi-node RabbitMQ clustered message broker with mirrored queues and health checks
+services/postgres-primary/Dockerfile|Create A multi-stage Dockerfile for a customized PostgreSQL database image with automated backup scripts pre-installed
