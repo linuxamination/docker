@@ -1,4 +1,3 @@
-apps/python-worker/Dockerfile|Create A slim Python worker Dockerfile using wheels caching, unbuffered logs, and non-root user
 apps/python-worker/docker-compose.yml|Create A Docker Compose manifest running a Python worker alongside environment files and resource caps
 apps/python-worker/.dockerignore|Create A .dockerignore file filtering virtualenvs, __pycache__, coverage reports, and .env files
 apps/node-api/Dockerfile|Create A production Node.js Dockerfile with dependency pruning, dumb-init signal handling, and healthcheck
@@ -14,3 +13,4 @@ stacks/rabbitmq-cluster/docker-compose.yml|Create A Docker Compose stack definin
 services/postgres-primary/Dockerfile|Create A multi-stage Dockerfile for a customized PostgreSQL database image with automated backup scripts pre-installed
 services/rabbitmq-cluster/Dockerfile|Create A clustered RabbitMQ Dockerfile with custom Erlang cookie management and enabled management plugins
 stacks/wordpress-lemp/docker-compose.yml|Create A Docker Compose stack for WordPress with Nginx, PHP-FPM, MariaDB, and persistent volumes
+services/go-microservice/Dockerfile|Create A multi-stage Go microservice Dockerfile with static binary compilation, ca-certificates inclusion, and non-root execution
