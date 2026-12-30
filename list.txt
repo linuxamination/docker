@@ -1,4 +1,3 @@
-apps/python-worker/docker-compose.yml|Create A Docker Compose manifest running a Python worker alongside environment files and resource caps
 apps/python-worker/.dockerignore|Create A .dockerignore file filtering virtualenvs, __pycache__, coverage reports, and .env files
 apps/node-api/Dockerfile|Create A production Node.js Dockerfile with dependency pruning, dumb-init signal handling, and healthcheck
 stacks/observability/docker-compose.yml|Create A Docker Compose monitoring stack wiring Prometheus, Grafana, and Loki with persistent volumes
@@ -14,3 +13,4 @@ services/postgres-primary/Dockerfile|Create A multi-stage Dockerfile for a custo
 services/rabbitmq-cluster/Dockerfile|Create A clustered RabbitMQ Dockerfile with custom Erlang cookie management and enabled management plugins
 stacks/wordpress-lemp/docker-compose.yml|Create A Docker Compose stack for WordPress with Nginx, PHP-FPM, MariaDB, and persistent volumes
 services/go-microservice/Dockerfile|Create A multi-stage Go microservice Dockerfile with static binary compilation, ca-certificates inclusion, and non-root execution
+stacks/kafka-cluster/docker-compose.yml|Create A Docker Compose manifest orchestrating a multi-broker Apache Kafka cluster with Zookeeper and external listener configurations

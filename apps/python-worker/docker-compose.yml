@@ -1,0 +1,52 @@
+version: "3.8"
+
+services:
+  python-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: python-worker:1.0.0
+    container_name: python-worker-app
+    restart: unless-stopped
+    
+    # Enforce non-root execution (assuming UID 10001 is created in the Dockerfile)
+    user: "10001:10001"
+    
+    # Load sensitive configurations and environment variables securely
+    env_file:
+      - .env
+      
+    # Production resource limits and reservations
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'
+          memory: 512M
+        reservations:
+          cpus: '0.10'
+          memory: 128M
+
+    # Read-only root filesystem for improved security posture (mount tmpfs if writes are required)
+    read_only: true
+    tmpfs:
+      - /tmp:size=64M
+
+    # Restrict container capabilities to the bare minimum
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+    # Ensure application health is actively monitored
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
