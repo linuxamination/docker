@@ -1,4 +1,3 @@
-stacks/observability/docker-compose.yml|Create A Docker Compose monitoring stack wiring Prometheus, Grafana, and Loki with persistent volumes
 stacks/observability/prometheus.yml|Create A Prometheus scrape configuration file tailored for containerized exporters and Compose targets
 stacks/postgres-ha/docker-compose.yml|Create A Docker Compose PostgreSQL setup with init scripts, read/write volumes, and backup sidecar
 stacks/postgres-ha/initdb.sql|Create An initialization SQL script creating application roles, schemas, and least-privilege grants
@@ -14,3 +13,4 @@ services/go-microservice/Dockerfile|Create A multi-stage Go microservice Dockerf
 stacks/kafka-cluster/docker-compose.yml|Create A Docker Compose manifest orchestrating a multi-broker Apache Kafka cluster with Zookeeper and external listener configurations
 services/java-backend/Dockerfile|Create a multi-stage Maven build Dockerfile optimizing runtime image size with a minimal JRE distribution
 services/fastapi-app/Dockerfile|Create A multi-stage production Dockerfile for a FastAPI application utilizing Uvicorn workers and poetry for dependency management
+stacks/secure-wordpress/docker-compose.yml|Create A hardened WordPress Docker Compose stack integrating MariaDB with encrypted secrets and automated backup sidecar containers
